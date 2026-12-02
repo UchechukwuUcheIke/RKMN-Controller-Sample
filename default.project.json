@@ -1,0 +1,13 @@
+{
+  "name": "RKMNControllerSample",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$path": "src/shared",
+      "DevPackages": {
+        "$path": "DevPackages"
+      }
+    }
+  }
+}
